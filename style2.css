@@ -1,0 +1,160 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: "Roboto", sans-serif;
+    background-color:#f4f4f4;
+    color: black;
+    line-height:1.6;
+}
+.entete{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background-color:white;
+    padding: 20px 40px;
+}
+.logo{
+    display:flex;
+    align-items:center;
+    gap: 10px;
+}
+.logo p{
+    color:green;
+    padding:10px;
+}
+.point-rouge{
+    height:30px;
+    width:30px;
+    border-radius:50%;
+    background-color:#ff5722;
+    box-shadow:0 0 0 15px green;
+}
+.navigations a {
+    text-decoration: none;
+    color: green;
+    font-weight: bold;
+}
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:40px;
+}
+.hero-texte h1{
+    font-size:4.5rem;
+    line-height:1.2;
+}
+.hero-texte p{
+    margin: 20px 0;
+}
+.hero-button{
+    display:flex;
+    gap:15px;
+}
+.btn-principal{
+    background-color:green;
+    text-decoration:none;
+    color:white;
+    padding:10px 20px;
+    border-radius:20px;
+}
+.btn-secondaire{
+    background-color:white;
+    text-decoration:none;
+    color:green;
+    padding:10px 20px;
+    border-radius:20px;
+    border:épx solid green;
+}
+.hero-image img{
+    width: 400px;
+    height: 250px;
+    border-radius: 10px;
+}
+.hero-image figcaption{
+    font-size: 16px;
+    font-style:italic;
+    color:#555;
+    text-align:center;
+}
+.interet{
+    padding: 40px;
+}
+.interet h2{
+    font-size:35px;
+}
+.interet p{
+    font-size:1rem;
+}
+.pourquoi{
+    display:flex;
+    gap:10px;
+    justify-content:space-between;
+    padding:40px;
+}
+.trois img{
+    border-radius:10px;
+    width:300px;
+}
+
+
+.pepiniere{
+    padding: 40px;
+    margin:0 auto;
+}
+.pepiniere h1{
+    font-size: 3rem;
+}
+.etape{
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+}
+.etape{
+    text-decoration:none;
+    color:black;
+    font-weight: bold;
+    text-align: center;
+    padding: 10px 15px;
+}
+.num{
+    background-color: green;
+    border-radius: 50%;
+    width: 50px;
+   display: flex;
+   justify-content: center;
+   margin: auto;
+}
+.pepiniere h2{
+    color:green;
+}
+.explorer{
+    display: flex;
+    gap:20px;
+   margin-top: 25px;
+}
+.un{
+    background-color: white;
+    padding:20px;
+    border-radius: 10px;
+    flex:1;
+}
+.un h3{
+    background-color: green;
+    color:white;
+    border-radius:20px;
+    margin-bottom: 15px;
+    display: inline-block;
+}
+.un a{
+    text-decoration: none;
+}
+footer{
+    background-color: green;
+    display: flex;
+    justify-content: space-between;
+    padding: 40px;
+}
