@@ -6,7 +6,6 @@
 body{
     font-family: "Roboto", sans-serif;
     background-color:#f4f4f4;
-    color: black;
     line-height:1.6;
 }
 .entete{
@@ -60,6 +59,7 @@ body{
     color:white;
     padding:10px 20px;
     border-radius:20px;
+    border:2px solid black;
 }
 .btn-secondaire{
     background-color:white;
@@ -67,7 +67,11 @@ body{
     color:green;
     padding:10px 20px;
     border-radius:20px;
-    border:épx solid green;
+    border:2px solid green;
+}
+.hero-image{
+    display: flex;
+    flex-wrap: wrap;
 }
 .hero-image img{
     width: 400px;
@@ -86,9 +90,6 @@ body{
 .interet h2{
     font-size:35px;
 }
-.interet p{
-    font-size:1rem;
-}
 .pourquoi{
     display:flex;
     gap:10px;
@@ -99,19 +100,11 @@ body{
     border-radius:10px;
     width:300px;
 }
-
-
 .pepiniere{
     padding: 40px;
-    margin:0 auto;
 }
 .pepiniere h1{
     font-size: 3rem;
-}
-.etape{
-    list-style: none;
-    display: flex;
-    justify-content: space-between;
 }
 .etape{
     text-decoration:none;
@@ -119,6 +112,9 @@ body{
     font-weight: bold;
     text-align: center;
     padding: 10px 15px;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
 }
 .num{
     background-color: green;
@@ -126,7 +122,6 @@ body{
     width: 50px;
    display: flex;
    justify-content: center;
-   margin: auto;
 }
 .pepiniere h2{
     color:green;
@@ -157,4 +152,9 @@ footer{
     display: flex;
     justify-content: space-between;
     padding: 40px;
+}
+@media(max-width: 768px){
+    .hero-texte h1{
+        font-size: 1.5rem;
+    }
 }
